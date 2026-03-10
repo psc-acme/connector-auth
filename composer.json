@@ -1,0 +1,39 @@
+{
+    "name": "psc-acme/connector-auth",
+    "description": "Package connector-auth for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\ConnectorAuth\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.3",
+        "symfony/http-kernel": "^6.2",
+        "symfony/process": "^7.0",
+        "league/flysystem": "^3.0",
+        "psc-acme/util-auth": "^1.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5",
+        "friendsofphp/php-cs-fixer": "^3.0"
+    },
+    "minimum-stability": "dev",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
